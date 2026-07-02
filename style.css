@@ -1,0 +1,46 @@
+.container{
+    width: 500px;
+    height: 300px;
+    border: 2px solid gray;
+    border-radius: 5px;
+    position: relative;
+    top: 150px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    box-shadow: 7px 7px 15px gray;
+    
+}
+body{
+    background-image: conic-gradient(red,yellow,green,rgb(34, 34, 252),rgb(91, 91, 91));
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 796px;
+}
+input{
+    width: 220px;
+    height: 23px;
+    border-radius: 6px;
+}
+input:hover{
+    cursor: pointer;
+    background-color: bisque;
+    border: 2px solid red;
+}
+button{
+    width: 120px;
+    height: 26px;
+    border-radius: 6px;
+}
+button:hover{
+    cursor: pointer;
+    background-color: bisque;
+    border: 2px solid red;
+    color: blue;
+    font-weight: bold;
+}
+img{
+    position: relative;
+    top: 10px;
+    left: -10px;
+}
